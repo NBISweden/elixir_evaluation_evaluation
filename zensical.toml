@@ -1,0 +1,80 @@
+[project]
+site_name = "ELIXIR evaluation evaluation"
+site_url = "https://nbisweden.github.io/elixir_evaluation_evaluation/"
+repo_url = "https://github.com/NBISweden/elixir_evaluation_evaluation"
+edit_uri = "blob/main/docs/"
+
+nav = [
+  { "Start" = "index.md" },
+  { "Abstract" = "abstract.md" },
+  { "Introduction" = "introduction.md" },
+  { "Research questions" = "research_questions.md" },
+  { "Methods" = [
+    { "Methods 1" = "methods_1.md" },
+    { "Methods 2" = "methods_2.md" },
+    { "Methods 3 overview" = "methods_3.md" },
+    { "Methods 3 phase 1" = "methods_3_phase_1_processing.md" },
+    { "Methods 4" = "methods_4.md" },
+  ] },
+  { "Results" = [
+    { "Results 1" = "results_1.md" },
+    { "Results 2" = "results_2.md" },
+    { "Results 3" = "results_3.md" },
+    { "Results 4" = "results_4.md" },
+  ] },
+  { "Conclusion" = "conclusion.md" },
+  { "Discussion" = "discussion.md" },
+  { "Misc" = [
+    { "Code of conduct" = "CODE_OF_CONDUCT.md" },
+    { "Contributing" = "CONTRIBUTING.md" },
+    { "ELIXIR evaluation" = "elixir_evaluation.md" },
+    { "Papers" = "papers/README.md" },
+    { "Presentations" = "presentations/README.md" },
+  ] },
+]
+
+[project.theme]
+logo = "logos/nbis_green_logo.svg"
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.expand",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view",
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.theme.palette]
+primary = "black"
+
+[project.markdown_extensions]
+toc.toc_depth = 3
+toc.permalink = true
+toc.permalink_title = "Anchor link to this section for reference"
+admonition = {}
+tables = {}
+attr_list = {}
+footnotes = {}
+pymdownx.details = {}
+pymdownx.tabbed.alternate_style = true
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.snippets = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.keys = {}
+md_in_html = {}
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
