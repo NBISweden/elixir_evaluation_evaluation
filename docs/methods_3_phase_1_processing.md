@@ -9,7 +9,12 @@ where the resulting processed data can be found at
 
 Filtered out are:
 
-- administrative questions, e.g. email addresses
+- administrative questions, e.g. email addresses.
+  We acknowledge that administrative questions have their place in,
+  among others, assessing the learners' demographics.
+  Such questions are not put in they survey to 'assess course quality',
+  even though they may be helpful in improving the course in some
+  quality metrics
 - duplicates
 
 ???- info "Overview of the steps shown here"
