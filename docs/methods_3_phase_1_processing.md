@@ -787,6 +787,12 @@ where the first number (always a `3` here) denotes the step
 (in this case, the step to remove duplicate questions),
 and the second number denotes the ID within that set of unique questions.
 
+Note that only close-to-literal duplicates are removed.
+For example, one could argue that the questions 
+'What other topics would you like to see covered in the future?'
+is the same question as 'Was there anything you felt was missing from the
+workshop?'. We keep both questions, as the tone differs.
+
 In this table, we remove the duplicates:
 
 !!! info "Table 3.2.2: overview of all unique questions"
