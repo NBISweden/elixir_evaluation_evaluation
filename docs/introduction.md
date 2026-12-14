@@ -60,6 +60,16 @@ as well as suggestions for improvements.
     - [Example 1, where some questions are assessed to be useless](https://github.com/UPPMAX/R-python-julia-matlab-HPC/blob/main/reflections/20241024_richel/README.md#evaluation-results)
     - [Example 2, where all questions are used](https://uppmax.github.io/programming_formalisms/reflections/2024_autumn/20241122_richel/)
 
+This paper assumes that student evaluations
+are useful tools to assess course quality,
+even though they may be not.
+
+???- question "How useful are student evaluations to assess course quality?"
+
+    > We do not measure teaching
+    > effectiveness. We measure what students say, and pretend it
+    > is the same thing. `[Stark and Freishtat, 2014]`
+
 Besides discussing the current survey question,
 this paper is the first to give a fully transparent process
 on how, with the same goals in mind, a similar set of
@@ -83,3 +93,7 @@ with the goal of helping to make course evaluations (even) more useful.
   "Analysis of Software and Data Carpentry’s pre-and post-workshop surveys."
   Software Carpentry. Retrieved April 13 (2018): 2023.
   [PDF](papers/jordan_et_al_2018.pdf)
+- `[Stark and Freishtat, 2014]`
+  Stark, P. B., & Freishtat, R. L. (2014).
+  An evaluation of course evaluations. ScienceOpen Research, 0.
+  [DOI: `10.14293/s2199-1006.1.sor-edu.aofrqa.v1`](https://doi.org/10.14293/s2199-1006.1.sor-edu.aofrqa.v1)

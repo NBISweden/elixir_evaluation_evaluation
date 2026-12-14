@@ -1,5 +1,11 @@
 # 4.2. Results of RQ2
 
+???- question "Which research question does this answer?"
+
+    This part of the methods is related to RQ2:
+
+    How does the academic literature relate to the ELIXIR evaluation questions?
+
 ???- question "What are the ELIXIR evaluation questions?"
 
     Read [the ELIXIR evaluation questions](elixir_evaluation.md).
@@ -89,6 +95,15 @@ This question originates from one of the two evaluations that
 this ELIXIR evaluation is based
 on (`[Jordan et al., 2018]`).
 
+`[Remedios and Lieberman, 2008]` find that 'Would you recommend this
+course to another student?' is helpful to estimate the enjoyment of
+students, but not useful to gauge the quality of teaching.
+Note that, for predicting the enjoyment, the question 
+'How much did you enjoy the course?' was even better
+<!-- Table 2: 'Q11. How much did you enjoy the course?' has 0.92 factor -->
+<!-- load, where 'Q12. Would you recommend this course to another student?' -->
+<!-- has 0.86 -->.
+
 Searching the literature
 for 'using course recommendation in evaluation'
 (and sentences alike) resulted in one relevant hit.
@@ -98,14 +113,16 @@ quality `[Ang et al., 2018]`.
 
 ???- question "What are the metrics for this question?"
 
-    These are the metrics collected at 2025-01-24 8:27 Stockholm
-    time ([https://training-metrics-dev.elixir-europe.org/feedback-report](https://training-metrics-dev.elixir-europe.org/feedback-report)):
+    These are the metrics collected at 2026-12-14 7:40 Stockholm
+    time ([https://tmd.elixir-europe.org/report/set/quality](https://training-metrics-dev.elixir-europe.org/feedback-report)):
 
     Reponse |n    |Frequency (%)
     --------|-----|--------------
-    Maybe   |19597|89.5
-    No      |1790 |8.2
-    Yes     |519  |2.4
+    Maybe   |1529 |8.15
+    No      |363  |1.93
+    Yes     |15874|84.60
+    -       |998  |5.32
+
 
 ## 4.2.4. Question 8
 
@@ -336,17 +353,16 @@ for 'using future contact in course evaluation'
   "Course recommendation as a construct in student evaluations:
   will students recommend your course?." Studies in Higher Education 43.6
   (2018): 944-959.
+- `[d'Apollonia and Abrami, 1997]` d'Apollonia, Sylvia, and Philip C. Abrami.
+  "Navigating student ratings of instruction."
+  American psychologist 52.11 (1997): 1198.
+- `[Benton and Cashin, 2013]` Benton, Stephen L., and William E. Cashin.
+  "Student ratings of instruction in college and university courses."
+  Higher education: Handbook of theory and research:
+  Volume 29. Dordrecht: Springer Netherlands, 2013. 279-326.
 - `[Brazas & Ouellette, 2016]` Brazas, Michelle D., and BF Francis Ouellette.
   "Continuing education workshops in bioinformatics positively impact
  research and careers." PLoS computational biology 12.6 (2016): e1004916.
-- `[Jordan et al., 2018]` Jordan, Kari, François Michonneau, and Belinda Weaver.
-  "Analysis of Software and Data Carpentry’s pre-and post-workshop surveys."
-  Software Carpentry. Retrieved April 13 (2018): 2023.
-  [PDF](papers/jordan_et_al_2018.pdf)
-- [Uttl et al., 2017] Uttl, Bob, Carmela A. White, and Daniela Wong Gonzalez.
-  "Meta-analysis of faculty's teaching effectiveness:
-  Student evaluation of teaching ratings and student learning are not related."
-  Studies in Educational Evaluation 54 (2017): 22-42.
 - `[Cohen, 1981]` Cohen, Peter A.
   "Student ratings of instruction and student achievement:
   A meta-analysis of multisection validity studies."
@@ -359,6 +375,22 @@ for 'using future contact in course evaluation'
   Are they related to what students learn?
   A meta-analysis and review of the literature."
   Journal of marketing education 31.1 (2009): 16-30.
+- `[Denson et al., 2021]` Denson, Nida, et al.
+  "Do diversity courses improve college student outcomes?
+  A meta-analysis." Journal of Diversity in Higher Education 14.4 (2021): 544.
+- `[Falchikov and Boud, 1989]` Falchikov, Nancy, and David Boud.
+  "Student self-assessment in higher education: A meta-analysis."
+  Review of educational research 59.4 (1989): 395-430.
+- `[Jordan et al., 2018]` Jordan, Kari, François Michonneau, and Belinda Weaver.
+  "Analysis of Software and Data Carpentry’s pre-and post-workshop surveys."
+  Software Carpentry. Retrieved April 13 (2018): 2023.
+  [PDF](papers/jordan_et_al_2018.pdf)
+- `[Remedios and Lieberman, 2008]` Remedios, R., & Lieberman, D. A. (2008).
+  I liked your course because you taught me well:
+  The influence of grades, workload, expectations and goals on
+  students' evaluations of teaching.
+  British Educational Research Journal, 34, 91-115.
+  [DOI: `10.1080/01411920701492043`](https://doi.org/10.1080/01411920701492043)
 - `[Schiekirka and Raupach, 2015]` Schiekirka, Sarah, and Tobias Raupach.
   "A systematic review of factors influencing student ratings
   in undergraduate medical education course evaluations."
@@ -367,23 +399,15 @@ for 'using future contact in course evaluation'
   "Student perceptions of evaluation in undergraduate medical education:
   A qualitative study from one medical school."
   BMC medical education 12.1 (2012): 45.
-- `[Falchikov and Boud, 1989]` Falchikov, Nancy, and David Boud.
-  "Student self-assessment in higher education: A meta-analysis."
-  Review of educational research 59.4 (1989): 395-430.
+- `[Strelan et al., 2020]` Strelan, Peter, Amanda Osborn, and Edward Palmer.
+  "Student satisfaction with courses and instructors in a flipped classroom:
+  A meta‐analysis." Journal of Computer Assisted Learning 36.3 (2020): 295-314.
+
+- [Uttl et al., 2017] Uttl, Bob, Carmela A. White, and Daniela Wong Gonzalez.
+  "Meta-analysis of faculty's teaching effectiveness:
+  Student evaluation of teaching ratings and student learning are not related."
+  Studies in Educational Evaluation 54 (2017): 22-42.
 - `[Vo and Diep, 2017]` Vo, Hien M., Chang Zhu, and Nguyet A. Diep.
   "The effect of blended learning on student performance at course-level
   in higher education: A meta-analysis."
   Studies in Educational Evaluation 53 (2017): 17-28.
-- `[Strelan et al., 2020]` Strelan, Peter, Amanda Osborn, and Edward Palmer.
-  "Student satisfaction with courses and instructors in a flipped classroom:
-  A meta‐analysis." Journal of Computer Assisted Learning 36.3 (2020): 295-314.
-- `[d'Apollonia and Abrami, 1997]` d'Apollonia, Sylvia, and Philip C. Abrami.
-  "Navigating student ratings of instruction."
-  American psychologist 52.11 (1997): 1198.
-- `[Benton and Cashin, 2013]` Benton, Stephen L., and William E. Cashin.
-  "Student ratings of instruction in college and university courses."
-  Higher education: Handbook of theory and research:
-  Volume 29. Dordrecht: Springer Netherlands, 2013. 279-326.
-- `[Denson et al., 2021]` Denson, Nida, et al.
-  "Do diversity courses improve college student outcomes?
-  A meta-analysis." Journal of Diversity in Higher Education 14.4 (2021): 544.
