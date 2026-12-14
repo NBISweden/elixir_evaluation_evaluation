@@ -24,6 +24,23 @@ as quoted from `[Gurwitz et al., 2020]`:
 - assess the quality of ELIXIR training events directly
   after they have taken place'
 
+???- question "What definition of 'course quality' is used?
+
+    When the goal of an evaluation is 'to assess course quality',
+    one would expect a definition of what course quality is.
+    Here is the definition from `[Gurwitz et al., 2020]`:
+
+    > We were interested in participant satisfaction 
+    > as a reflection on training quality in order
+    > to be able to inform best practice for ELIXIR training.
+    > We acknowledge that training quality is more complex than solely 
+    > participant satisfaction and that the community would benefit
+    > from future work
+    > to obtain a fuller picture on training quality.
+
+    Hence, in this survey, course quality *is equal to*
+    course satisfaction.
+
 The resulting metrics can be found at
 [https://training-metrics-dev.elixir-europe.org/all-reports](https://training-metrics-dev.elixir-europe.org/all-reports).
 
