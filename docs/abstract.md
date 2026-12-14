@@ -2,8 +2,8 @@
 
 NBIS teaches, among others, bioinformatics courses, which are
 evaluated with an anonymous survey sent its learners.
-Part of this survey consists of mandatory questions to assess
-course quality.
+Part of this survey consists of mandatory questions to 'assess
+course quality'.
 However, there is discussion in how useful these questions are
 in achieving their goal.
 Here, we describe the history of this survey, how its questions
